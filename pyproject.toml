@@ -3,7 +3,7 @@ name = "droste-effect-mcp"
 version = "0.1.0"
 description = "Droste effect visual vocabulary MCP server — recursive self-reference composition taxonomy for image generation prompt enhancement"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["numpy"]
 
 [build-system]
 requires = ["hatchling"]
