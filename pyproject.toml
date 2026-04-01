@@ -1,0 +1,16 @@
+[project]
+name = "droste-effect-mcp"
+version = "0.1.0"
+description = "Droste effect visual vocabulary MCP server — recursive self-reference composition taxonomy for image generation prompt enhancement"
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+droste-effect-mcp = "droste_effect_mcp_sketch:create_server"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
